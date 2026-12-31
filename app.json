@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "scheme": "rentroost",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "backgroundColor": "#F5F7FA",
     "primaryColor": "#142B4A",
     "newArchEnabled": true,
@@ -17,14 +17,46 @@
       "adaptiveIcon": {
         "backgroundColor": "#142B4A"
       },
-      "edgeToEdgeEnabled": true
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       "expo-router",
-      "expo-sqlite"
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#142B4A"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "RentRoost uses photos for landlord profiles, properties, tenants, maintenance, and receipts."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "1e30b6be-34ed-4fd2-a167-501c04552295"
+      }
     }
   }
 }
