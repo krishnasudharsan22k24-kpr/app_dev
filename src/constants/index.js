@@ -1,1 +1,8 @@
-export { COLORS, APP_CONFIG, SPACING, RADIUS } from './theme';
+export {
+  COLORS,
+  APP_CONFIG,
+  SPACING,
+  RADIUS,
+  TYPOGRAPHY,
+  SHADOWS,
+} from './theme';
